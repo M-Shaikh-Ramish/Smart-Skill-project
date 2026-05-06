@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Professional CV | Smart Skills</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="background-fx" class="background-fx"></div>
+
+    <nav>
+        <a href="index.html" class="logo">SmartSkills.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="skills.html">Store Skills</a>
+            <a href="cv.html">Generate CV</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <span
+                style="color: var(--text-primary); font-weight: 800; font-size: 1.1rem; border: 2px solid var(--accent-red); padding: 0.3rem 1rem; border-radius: 20px;">Hi,
+                <span id="welcomeName">User</span></span>
+            <a href="login.html" class="btn-primary" style="padding: 0.5rem 1.5rem; border-width: 2px;">Edit Profile</a>
+        </div>
+    </nav>
+
+    <main>
+        <div style="max-width: 1000px; margin: 0 auto; position: relative;">
+            <div class="text-center mb-2" style="margin-bottom: 4rem;">
+                <h2 style="font-size: 4rem; color: var(--accent-red); font-family: 'Playfair Display', serif;">The
+                    Master CV</h2>
+                <p style="color: var(--text-secondary); font-size: 1.5rem; font-weight: 600;">Ready to bypass ATS
+                    systems while maintaining striking design.</p>
+            </div>
+
+            <button class="btn-secondary print-btn" onclick="window.print()"
+                style="padding: 1rem 2rem; font-size: 1.2rem; transform: translateY(-20px);">🖨️ Print / Save
+                PDF</button>
+
+            <div id="cvContent" class="cv-preview">
+                <!-- CV Content gets dynamically injected here from app.js based on Fake Data -->
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

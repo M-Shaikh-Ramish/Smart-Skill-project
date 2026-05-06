@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Profile | Smart Skills</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="background-fx" class="background-fx"></div>
+
+    <nav>
+        <a href="index.html" class="logo">SmartSkills.</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="skills.html">Store Skills</a>
+            <a href="cv.html">Generate CV</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="services.html">Services</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <span
+                style="color: var(--text-primary); font-weight: 800; font-size: 1.1rem; border: 2px solid var(--accent-red); padding: 0.3rem 1rem; border-radius: 20px;">Hi,
+                <span id="welcomeName">User</span></span>
+            <a href="login.html" class="btn-primary" style="padding: 0.5rem 1.5rem; border-width: 2px;">Edit Profile</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="card" style="max-width: 800px; margin: 0 auto; margin-top: 2rem;">
+            <h2 class="text-center mb-1"
+                style="font-size: 3.5rem; color: var(--accent-green); font-family: 'Playfair Display', serif;">Edit
+                Profile / Join</h2>
+            <p class="text-center mb-2" style="color: var(--text-secondary); font-size: 1.3rem;">Let’s get the basics
+                down so we can automate your entire digital presence.</p>
+
+            <form id="loginForm" style="margin-top: 3rem;">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+
+                <input type="text" id="title" placeholder="Professional Title (e.g., Lead Architect)" required>
+
+                <textarea id="about"
+                    placeholder="Tell us your story. This will directly feed your Portfolio and CV summaries..."
+                    rows="6"></textarea>
+
+                <button type="submit" class="btn-primary"
+                    style="width: 100%; font-size: 1.5rem; padding: 1.3rem; margin-top: 1rem;">Save Profile &
+                    Continue</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
